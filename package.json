@@ -1,0 +1,17 @@
+{
+  "name": "abc-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Website for atlas builders community (abc)",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/sync-luma.mjs && vite build && node scripts/seo.mjs",
+    "preview": "vite preview",
+    "sync": "node scripts/sync-luma.mjs"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
