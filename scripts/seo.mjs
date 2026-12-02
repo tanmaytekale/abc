@@ -5,7 +5,7 @@
 // Set SITE_URL to change the address (default is the GitHub Pages address).
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 
-const SITE = (process.env.SITE_URL || "https://tanmaytekale.github.io/abc").replace(/\/$/, "");
+const SITE = (process.env.SITE_URL || "https://tanmaytekale.com/abc").replace(/\/$/, "");
 const dist = new URL("../dist/", import.meta.url);
 const base = readFileSync(new URL("index.html", dist), "utf8");
 const events = JSON.parse(readFileSync(new URL("../src/luma-events.json", import.meta.url), "utf8"));
